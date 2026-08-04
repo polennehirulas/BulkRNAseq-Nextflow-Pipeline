@@ -1,0 +1,29 @@
+name: nextflow_dev_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # R and Core Packages
+  - r-base=4.3.3
+  - r-optparse
+  - r-dplyr
+  - r-tibble
+  - r-ggplot2
+  - r-pheatmap
+  - r-rcolorbrewer
+  - r-ggrepel
+  
+  # Bioconductor Packages
+  - bioconductor-rsubread
+  - bioconductor-edger
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - bioconductor-clusterprofiler
+  - bioconductor-org.hs.eg.db
+  - bioconductor-enrichplot
+  
+  # Python and Reporting Packages
+  - python=3.10
+  - pandas
+  - python-docx

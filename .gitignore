@@ -1,0 +1,10 @@
+work/
+.nextflow/
+.nextflow.log*
+*.bam
+*.fastq.gz
+custom_manual_results/
+nextflow_results/
+.Rproj.user/
+.Rhistory
+.RData
